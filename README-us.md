@@ -25,7 +25,8 @@ showing the new interface and added features.
 ---
 
 ## 🌐 Live Demo
-👉
+
+👉 https://isaakaw.github.io/hogwarts-houses/
 
 --- 
 
@@ -47,6 +48,8 @@ showing the new interface and added features.
 
 ## 🚀 Deploy
 The project is hosted on GitHub Pages.
+
+[Ver aqui](https://isaakaw.github.io/hogwarts-houses/)
 
 ---
 ## 📜 License
