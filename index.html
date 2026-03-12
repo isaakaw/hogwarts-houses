@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hogwarts Houses</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dark.css" />
+    <script src="js/data.js" defer></script>
+    <script src="js/particles.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <!-- <script src="script.js" defer></script> -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div id="particles"></div>
+    <header>
+      <h1>Hogwarts</h1>
+      <p>Explore as casas da escola de magia</p>
+    </header>
+
+    <nav>
+      <a href="#casas">Casas</a>
+      <a href="#quiz">Chapéu Seletor</a>
+
+      <button id="dark-mode-button" onclick="darkMode()">🌙</button>
+    </nav>
+
+    <section class="hero">
+      <h2>Descubra sua casa</h2>
+
+      <p>O chapéu seletor revelará seu destino em Hogwarts.</p>
+
+      <button onclick="sortearCasa()">Descobrir</button>
+
+      <p id="resultado"></p>
+    </section>
+
+    <section id="casas" class="grid">
+      <div class="card" data-casa="grifinoria">
+        <img src="imagens/grifinoria.webp" />
+
+        <h3>Grifinória</h3>
+
+        <p>Coragem e bravura.</p>
+      </div>
+
+      <div class="card" data-casa="lufalufa">
+        <img src="imagens/lufalufa.webp" />
+
+        <h3>Lufa-Lufa</h3>
+
+        <p>Lealdade e trabalho duro.</p>
+      </div>
+
+      <div class="card" data-casa="corvinal">
+        <img src="imagens/corvinal.webp" />
+
+        <h3>Corvinal</h3>
+
+        <p>Sabedoria e criatividade.</p>
+      </div>
+
+      <div class="card" data-casa="sonserina">
+        <img src="imagens/sonserina.webp" />
+
+        <h3>Sonserina</h3>
+
+        <p>Ambição e liderança.</p>
+      </div>
+    </section>
+
+    <div id="modal" class="modal">
+      <div class="modal-conteudo">
+        <span class="fechar">&times;</span>
+
+        <img id="modal-img" />
+
+        <h2 id="modal-titulo"></h2>
+
+        <p id="modal-texto"></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Projeto feito por Isaac Kawan</p>
+    </footer>
+  </body>
+</html>
